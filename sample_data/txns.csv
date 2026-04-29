@@ -1,0 +1,10 @@
+timestamp,sender,recipient,amount_usd
+1714000000,agent_a,service_b,0.50
+1714000001,service_b,compute_c,0.30
+1714000002,compute_c,agent_a,0.20
+1714000003,agent_a,service_b,0.40
+1714000004,compute_c,data_d,0.15
+1714000005,data_d,storage_e,0.10
+1714000006,storage_e,compute_c,0.08
+1714000007,agent_a,data_d,0.12
+1714000008,data_d,agent_a,0.09
